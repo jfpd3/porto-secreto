@@ -1,0 +1,5 @@
+# TODO: substituir jfpd3.github.io/porto-secreto pelo dominio real quando existir
+User-agent: *
+Allow: /
+
+Sitemap: https://jfpd3.github.io/porto-secreto/sitemap.xml
