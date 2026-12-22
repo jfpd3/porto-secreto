@@ -49,7 +49,7 @@ def fetch_photos():
         url = f"https://commons.wikimedia.org/wiki/Special:FilePath/{filename}?width=1920"
         data = get(url)
         img = Image.open(io.BytesIO(data)).convert("RGB")
-        for width, suffix in ((1600, ""), (900, "-900")):
+        for width, suffix in ((1600, ""), (900, "-900"), (600, "-600")):
             out = img.copy()
             if out.width > width:
                 out = out.resize(

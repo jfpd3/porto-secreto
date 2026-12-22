@@ -179,11 +179,11 @@ section.band{padding:76px 0}
   font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.95rem}
 .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
   padding:26px 28px;margin:26px 0;box-shadow:var(--shadow-sm)}
-.box h3{margin-top:0}
+.box h2,.box h3{margin-top:0}
 .box.verdict{position:relative;background:linear-gradient(160deg,#fffdf8, #f7efdb);
   border:1.5px solid var(--sand);padding:32px 32px 26px;overflow:hidden}
 .box.verdict::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--terra)}
-.box.verdict h3{font-size:.78rem;font-family:'Inter',sans-serif;font-weight:800;
+.box.verdict h2,.box.verdict h3{font-size:.78rem;font-family:'Inter',sans-serif;font-weight:800;
   letter-spacing:.16em;text-transform:uppercase;color:var(--terra-ink);margin:0 0 12px}
 .box.verdict p{font-size:1.13rem;line-height:1.62;color:var(--ink);margin:0}
 .box.warn{border-left:6px solid var(--terra)}
@@ -227,7 +227,7 @@ footer.site{background:var(--navy-2);color:#c3d0dc;margin-top:88px}
 @media(min-width:820px){.footer-top{grid-template-columns:1.6fr 1fr 1fr}}
 .footer-brand .logo{font-size:1.5rem;margin-bottom:14px}
 .footer-brand p{color:#a9bccb;font-size:.97rem;max-width:40ch;margin:0}
-footer.site h3{color:#fff;font-family:'Inter',sans-serif;font-size:.78rem;font-weight:800;
+footer.site h3,footer.site .footer-title{color:#fff;font-family:'Inter',sans-serif;font-size:.78rem;font-weight:800;
   letter-spacing:.16em;text-transform:uppercase;margin:4px 0 16px}
 footer.site nav{display:flex;flex-direction:column;gap:10px;font-weight:600;font-size:.97rem}
 footer.site nav a{color:#dfe7ee;width:fit-content}
@@ -284,3 +284,6 @@ section[id]{scroll-margin-top:64px}
   table{min-width:0;font-size:.9rem}
   th,td{padding:11px 12px}
 }
+
+.guide-body .early-cta{margin-top:18px}
+.guide-body h3{margin:22px 0 6px}
